@@ -1,17 +1,11 @@
-# Quartz v4
+# English Garden Site
 
-> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
+Quartz wrapper for the English version of Daniyar Supiyev's digital garden.
 
-Quartz is a set of tools that helps you publish your [digital garden](https://jzhao.xyz/posts/networked-thought) and notes as a website for free.
+- Public domain: `en.dus.garden`
+- Content source: `content` submodule, pointing to `https://github.com/uthunderbird/garden.git`
+- Build root: `content/content/en`
+- Hosting: GitHub Pages
 
-🔗 Read the documentation and get started: https://quartz.jzhao.xyz/
+The source of truth for content remains the shared garden repository. This repository should only contain site infrastructure, Quartz configuration, and deployment wiring for the English publication surface.
 
-[Join the Discord Community](https://discord.gg/cRFFHYye7t)
-
-## Sponsors
-
-<p align="center">
-  <a href="https://github.com/sponsors/jackyzha0">
-    <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
-  </a>
-</p>

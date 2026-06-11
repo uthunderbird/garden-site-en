@@ -8,15 +8,15 @@ import * as Plugin from "./quartz/plugins"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "Сад Данияра",
-    pageTitleSuffix: " — Сад Данияра",
+    pageTitle: "Daniyar Garden",
+    pageTitleSuffix: " — Daniyar Garden",
     enableSPA: true,
     enablePopovers: true,
     analytics: {
       provider: "plausible",
     },
-    locale: "ru-RU",
-    baseUrl: "dus.garden",
+    locale: "en-US",
+    baseUrl: "en.dus.garden",
     ignorePatterns: ["private", "templates", ".obsidian", "drafts"],
     defaultDateType: "modified",
     theme: {
